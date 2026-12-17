@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pious-healthcare-service.vercel.app/sitemap.xml
